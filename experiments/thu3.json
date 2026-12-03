@@ -1,0 +1,13 @@
+{
+  "note": "Thêm 100 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"hsv_h": 0.015,
+  "hsv_s": 0.7,
+  "hsv_v": 0.4,
+  "fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
